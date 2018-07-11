@@ -1,58 +1,76 @@
 ----
-
-*Assumes GIT is already setup and ready to go.*
-
+*A few useful tip on using GitHub.*
 ----
-
+### Cloning a Repository
+This is used to copy from a github repository to your local macche
+```
+% git clone [REPOSITORY NAME]
+% git clone https://github.com/obrianimo/AGRA-KMS.git
 
 ### Reverting mistakes
 
 Reverting a single mistake...
+```
 git log
 git revert __COMMIT_NUM__   # copy from log; start from the top most commit and work down until all commits are reverted
- 
+``` 
 
 Reverting local code to github's code...
+```
 git fetch origin
 git reset --hard origin/__BRANCH_NAME__
-
+```
 Examples:
+```
 git reset --hard origin/master
 git reset --hard origin/dev
 git reset --hard origin/sufia-integration
- 
+``` 
 
 ### Keeping everything clean and happy
 
 Make sure master is up to date
-`git checkout master`
-`git pull origin master   # brings master upto date with what is in github`
+```
+git checkout master 
+git pull origin master   # brings master upto date with what is in github
+```
 Rebase local branch to remote branch (e.g. pull in others work)
-`git checkout my_branch`
-`git rebase my_branch     # I use pull in Tower with rebase checked`
+```
+git checkout my_branch
+git rebase my_branch     # I use pull in Tower with rebase checked
+```
 Rebase local branch to master
-`git checkout my_branch`
-`git rebase master        # pull master first (see 'Make sure master is up to date' above)`
+
+```
+git checkout my_branch
+git rebase master        # pull master first (see 'Make sure master is up to date' above)
+```
 
 _if you get message about being X behind and Y ahead, do the following to sync everything back up_
 _NOTE: used when my_branch has been pushed to github and subsequent changes were made to master_
-
+```
 git push --force-with-lease origin my_branch
+```
 Squash multiple commits to one ([reference|https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit])
+```
 git checkout my_branch
 git log                  # count number of commits since branch creation
 git rebase -i HEAD~3     # replace 3 with the number of commits
-
+```
 _in editor, leave first line as pick; change all other lines to s_
 
-`git push origin my_branch --force.`
+```
+git push origin my_branch --force
+```
 Just want to change the latest commit message?
-`git commit --amend`
+```
+git commit --amend
+```
  
 
 ----
 
-*** Fetch vs. Pull & Merge vs. Rebase
+### Fetch vs. Pull & Merge vs. Rebase
 
 Reference: [Fetch, Pull|https://help.github.com/articles/fetching-a-remote/]
 
@@ -429,28 +447,16 @@ Reference:[http://badge.fury.io/|http://badge.fury.io/]
 
 One Time Configuration
 
-* None
+_None_
 
 Configure Badge
 
-* None
+_None_
 
 Add Badge
 
-* Edit  README.md and add something like ...\\
+_Edit  README.md and add something like ..._
  
-#  [![Gem Version](https://badge.fury.io/rb/_REPOSITORY_-_PROJECT_.svg)](http://badge.fury.io/rb/_REPOSITORY_-_PROJECT_)
+## [![Gem Version](https://badge.fury.io/rb/_REPOSITORY_-_PROJECT_.svg)](http://badge.fury.io/rb/_REPOSITORY_-_PROJECT_)
 [![Gem Version](https://badge.fury.io/rb/ld4l-open_annotation_rdf.svg)](http://badge.fury.io/rb/ld4l-open_annotation_rdf)
-\\ \\
-\\
-
-
-\\
-
-
-----
-
-\\
-
-
-\\
+ 
