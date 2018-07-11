@@ -23,9 +23,7 @@ Examples:
 ```
 git reset --hard origin/master
 git reset --hard origin/dev
-git reset --hard origin/sufia-integration
 ``` 
-
 ## Keeping everything clean and happy
 
 _Make sure master is up to date_
