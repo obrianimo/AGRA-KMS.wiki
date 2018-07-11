@@ -1,7 +1,7 @@
 ----
 *A few useful tip on using GitHub.*
 ----
-### Cloning a Repository
+## Cloning a Repository
 This is used to copy from a github repository to your local macche
 ```
 git clone [REPOSITORY NAME]
@@ -14,9 +14,7 @@ Reverting a single mistake...
 git log
 git revert __COMMIT_NUM__   # copy from log; start from the top most commit and work down until all commits are reverted
 ``` 
-
-Reverting local code to github's code...
-
+## Reverting local code to github's code...
 ```
 git fetch origin
 git reset --hard origin/__BRANCH_NAME__
@@ -28,26 +26,25 @@ git reset --hard origin/dev
 git reset --hard origin/sufia-integration
 ``` 
 
-### Keeping everything clean and happy
+## Keeping everything clean and happy
 
-Make sure master is up to date
+_Make sure master is up to date_
 ```
 git checkout master 
 git pull origin master   # brings master upto date with what is in github
 ```
-Rebase local branch to remote branch (e.g. pull in others work)
+_Rebase local branch to remote branch (e.g. pull in others work)_
 ```
 git checkout my_branch
 git rebase my_branch     # I use pull in Tower with rebase checked
 ```
 
-Rebase local branch to master
+_Rebase local branch to master_
 
 ```
 git checkout my_branch
 git rebase master        # pull master first (see 'Make sure master is up to date' above)
 ```
-
 _if you get message about being X behind and Y ahead, do the following to sync everything back up_
 _NOTE: used when my_branch has been pushed to github and subsequent changes were made to master_
 ```
