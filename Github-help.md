@@ -7,8 +7,7 @@ This is used to copy from a github repository to your local macche
 git clone [REPOSITORY NAME]
 git clone https://github.com/obrianimo/AGRA-KMS.git
 ```
-
-### Reverting mistakes
+## Reverting mistakes
 
 Reverting a single mistake...
 ```
@@ -41,6 +40,7 @@ Rebase local branch to remote branch (e.g. pull in others work)
 git checkout my_branch
 git rebase my_branch     # I use pull in Tower with rebase checked
 ```
+
 Rebase local branch to master
 
 ```
