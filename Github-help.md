@@ -4,8 +4,8 @@
 ### Cloning a Repository
 This is used to copy from a github repository to your local macche
 ```
-% git clone [REPOSITORY NAME]
-% git clone https://github.com/obrianimo/AGRA-KMS.git
+git clone [REPOSITORY NAME]
+git clone https://github.com/obrianimo/AGRA-KMS.git
 ```
 
 ### Reverting mistakes
@@ -22,7 +22,6 @@ Reverting local code to github's code...
 git fetch origin
 git reset --hard origin/__BRANCH_NAME__
 ```
-
 Examples:
 ```
 git reset --hard origin/master
@@ -68,9 +67,7 @@ git push origin my_branch --force
 Just want to change the latest commit message?
 ```
 git commit --amend
-```
- 
-
+``` 
 ----
 
 ### Fetch vs. Pull & Merge vs. Rebase
@@ -103,7 +100,7 @@ git rebase master| * re-writes project history
 
 ----
 
-*** Forking and syncing upstream
+### Forking and syncing upstream
 
 **One time configuration of the upstream (the repo you forked) in your forked app**
 
@@ -128,19 +125,16 @@ git fetch upstream
 git checkout master        # or branch for PR if you don't want to merge directly into master
 git merge upstream/master  # same no matter which branch you checked out/created
 
-# now push to github the usual way
- 
-
- 
-
+_now push to github the usual way_ 
 ----
 
 ### Create a new local git repository
 
-* Navigate to the project main directory.
-* Execute git init command
+_Navigate to the project main directory._
+_Execute git init command_
+```
 $ git init .
-
+```
  
 
 ----
@@ -149,38 +143,40 @@ $ git init .
 
 _Listing branches__
 
-h5. List all branches on localhost
-
+  List all branches on localhost
+```
 $ git branch
 * master
   v1.1_bugs
   v2.0_dev
 NOTE: * means that master is the active branch in the local git repository.  Any changes will go to the active branch.
-
+```
  
 
-h5. Listing all branches on remote
+ Listing all branches on remote
+```
 $ git ls-remote --heads <remote-name>
 $ git ls-remote --heads origin
 d83fc4d63484c4e8ca62793d3eb14f4c3dce74c7    refs/heads/development
 ab079b4e6caf22b4a52475df5152f6f6026d3cb2    refs/heads/fix_15_put_sensitive_data_in_env
 584917d29b8b556d5e4ca3808eed18f21b689391    refs/heads/master
- 
+``` 
 
-h5. Listing all tags on remote
+ Listing all tags on remote
+```
 $ git tag -l
- 
+``` 
 
- Creating branches
+### Creating branches
 
-h5. Adding a branch on localhost
+Adding a branch on localhost
 $ git branch __NEW_BRANCH_NAME__
 $ git branch v2.0_bugs
  
 
  Switching branches
 
-h5. Switching to a different branch on localhost
+Switching to a different branch on localhost
 $ git checkout __LOCAL_BRANCH_TO_MAKE_ACTIVE__
 $ git checkout v2.0_dev
 $ git branch
@@ -191,7 +187,7 @@ NOTE: * means that v2.0_dev is now the active branch in the local git repository
 
  
 
-h5. OR Add and Switch in one command
+ OR Add and Switch in one command
 $ git branch
 * master
 $ git checkout -b _LOCAL_BRANCH_TO_ADD_AND_MAKE_ACTIVE_
@@ -201,24 +197,24 @@ $ git branch
 * v2.0_dev
  
 
-h5. Switching to a remote branch
+ Switching to a remote branch
 $ git checkout -b _LOCAL_BRANCH_NAME_ --track _REMOTE_REPO_NAME_/_REMOTE_BRANCH_NAME_
 $ git checkout -b fix_15_put_sensitive_data_in_env --track origin/fix_15_put_sensitive_data_in_env
  
 
-h5. Switching to a remote tag
+  Switching to a remote tag
 $ git checkout tags/_REMOTE_TAG_NAME_ -b _LOCAL_BRANCH_NAME_
 $ git checkout tags/9.7.0 -b 9.7.0_bug_fixes
  
 
-h5. Switching to a commit
+ Switching to a commit
 $ git checkout -b _LOCAL_BRANCH_NAME_TO_CREATE_ _COMMIT_ID_FROM_GITHUB_
 $ git checkout -b esmis_pinned ea3d5ed039edd6d4a07cc41bd09eb58edd1f2b3a
  
 
  Pushing to a branch
 
-h5. Pushing changes to branch in github
+  Pushing changes to branch in github
 
 *Reference:* [git push|https://git-scm.com/docs/git-push]
 
@@ -229,7 +225,7 @@ $ git push github v2.0_dev
 
  Pulling from a branch
 
-h5. Pulling a branch from github
+  Pulling a branch from github
 
 Same steps as pulling master from github.  Except the last step...
 $ git pull __REMOTE_REPO_NAME__   __REMOTE_BRANCH_TO_PULL__
@@ -238,7 +234,7 @@ $ git pull github v2.0_dev
 
  Merge changes into local branch
 
-h5. Merge changes in master into my branch
+  Merge changes in master into my branch
 
 Make sure master is up to date. 
 
@@ -269,7 +265,7 @@ NOTE: If there are no conflicts, it merges changes in master into the active bra
 
  
 
-h5. Making a Pull Request
+  Making a Pull Request
 
 Create the new branch in which to work...
 
@@ -292,10 +288,10 @@ $ git branch
 
 Make changes to branch.
 
-# Write tests.
-# Code.
-# Run tests.
-# When all tests pass...
+* Write tests.
+* Code.
+* Run tests.
+* When all tests pass...
 
 Follow steps for merging master into the branch to make sure master hasn't changed.  Resolve conflicts if needed.  push and pull if needed.
 
