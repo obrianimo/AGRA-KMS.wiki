@@ -19,11 +19,11 @@ git revert __COMMIT_NUM__   # copy from log; start from the top most commit and 
 git fetch origin
 git reset --hard origin/__BRANCH_NAME__
 ```
-Examples:
-```
-git reset --hard origin/master
-git reset --hard origin/dev
-``` 
+Examples
+ 
+`git reset --hard origin/master`
+`git reset --hard origin/dev`
+  
 ## Keeping everything clean and happy
 
 _Make sure master is up to date_
