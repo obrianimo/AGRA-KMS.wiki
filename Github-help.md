@@ -22,20 +22,20 @@ git reset --hard origin/dev
 git reset --hard origin/sufia-integration
  
 
-*** Keeping everything clean and happy
+### Keeping everything clean and happy
 
 Make sure master is up to date
-git checkout master
-git pull origin master   # brings master upto date with what is in github
+`git checkout master`
+`git pull origin master   # brings master upto date with what is in github`
 Rebase local branch to remote branch (e.g. pull in others work)
-git checkout my_branch
-git rebase my_branch     # I use pull in Tower with rebase checked
+`git checkout my_branch`
+`git rebase my_branch     # I use pull in Tower with rebase checked`
 Rebase local branch to master
-git checkout my_branch
-git rebase master        # pull master first (see 'Make sure master is up to date' above)
+`git checkout my_branch`
+`git rebase master        # pull master first (see 'Make sure master is up to date' above)`
 
-# if you get message about being X behind and Y ahead, do the following to sync everything back up
-# NOTE: used when my_branch has been pushed to github and subsequent changes were made to master
+_if you get message about being X behind and Y ahead, do the following to sync everything back up_
+_NOTE: used when my_branch has been pushed to github and subsequent changes were made to master_
 
 git push --force-with-lease origin my_branch
 Squash multiple commits to one ([reference|https://github.com/ginatrapani/todo.txt-android/wiki/Squash-All-Commits-Related-to-a-Single-Issue-into-a-Single-Commit])
@@ -43,11 +43,11 @@ git checkout my_branch
 git log                  # count number of commits since branch creation
 git rebase -i HEAD~3     # replace 3 with the number of commits
 
-# in editor, leave first line as pick; change all other lines to s
+_in editor, leave first line as pick; change all other lines to s_
 
-git push origin my_branch --force.
+`git push origin my_branch --force.`
 Just want to change the latest commit message?
-git commit --amend
+`git commit --amend`
  
 
 ----
