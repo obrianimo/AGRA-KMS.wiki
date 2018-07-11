@@ -6,6 +6,7 @@ This is used to copy from a github repository to your local macche
 ```
 % git clone [REPOSITORY NAME]
 % git clone https://github.com/obrianimo/AGRA-KMS.git
+```
 
 ### Reverting mistakes
 
@@ -16,10 +17,12 @@ git revert __COMMIT_NUM__   # copy from log; start from the top most commit and 
 ``` 
 
 Reverting local code to github's code...
+
 ```
 git fetch origin
 git reset --hard origin/__BRANCH_NAME__
 ```
+
 Examples:
 ```
 git reset --hard origin/master
@@ -132,7 +135,7 @@ git merge upstream/master  # same no matter which branch you checked out/created
 
 ----
 
-h3. Create a new local git repository
+### Create a new local git repository
 
 * Navigate to the project main directory.
 * Execute git init command
@@ -142,11 +145,12 @@ $ git init .
 
 ----
 
-h3. Working with Branches
+### Working with Branches
 
-h4. Listing branches
+_Listing branches__
 
 h5. List all branches on localhost
+
 $ git branch
 * master
   v1.1_bugs
@@ -167,14 +171,14 @@ h5. Listing all tags on remote
 $ git tag -l
  
 
-h4. Creating branches
+ Creating branches
 
 h5. Adding a branch on localhost
 $ git branch __NEW_BRANCH_NAME__
 $ git branch v2.0_bugs
  
 
-h4. Switching branches
+ Switching branches
 
 h5. Switching to a different branch on localhost
 $ git checkout __LOCAL_BRANCH_TO_MAKE_ACTIVE__
@@ -212,7 +216,7 @@ $ git checkout -b _LOCAL_BRANCH_NAME_TO_CREATE_ _COMMIT_ID_FROM_GITHUB_
 $ git checkout -b esmis_pinned ea3d5ed039edd6d4a07cc41bd09eb58edd1f2b3a
  
 
-h4. Pushing to a branch
+ Pushing to a branch
 
 h5. Pushing changes to branch in github
 
@@ -223,7 +227,7 @@ $ git push __REMOTE_REPO_NAME__   __LOCAL_BRANCH_TO_PUSH__
 $ git push github v2.0_dev
  
 
-h4. Pulling from a branch
+ Pulling from a branch
 
 h5. Pulling a branch from github
 
@@ -232,7 +236,7 @@ $ git pull __REMOTE_REPO_NAME__   __REMOTE_BRANCH_TO_PULL__
 $ git pull github v2.0_dev
  
 
-h4. Merge changes into local branch
+ Merge changes into local branch
 
 h5. Merge changes in master into my branch
 
@@ -308,155 +312,3 @@ In github, create pull request
 * Verify tests complete and pass
 
 ----
-
- 
-
-h3. Useful Tools integrated with github
-
-h4. Travis - Auto-testing
-
-Reference:  [Travis and Github - Getting Started|http://docs.travis-ci.com/user/getting-started/]
-
-One Time Configuration
-
-* Follow Step 1 & 2 in Getting Started document.
-
-Configure Badge
-
-* Follow Step 3 and add a .travis.yml file.  Example...
-language: ruby
-bundler_args: --without debug
-script: "bundle exec rspec spec"
-rvm:
-  - 1.9.3
-  - 2.0.0
-  - 2.1.0
-  - 2.1.1
-  - jruby-19mode
-matrix:
-  allow_failures:
-      - rvm: jruby-19mode
-\\ \\
-\\
-{color:#800000}*ERROR: Permission denied (publickey).*{color}
-If you include any dependencies in the Gemfile instead of the gemspec file, the Travis tests will get the following error.
-Fetching git@github.com:ActiveTriples/ActiveTriples.git
-Permission denied (publickey).
-fatal: Could not read from remote repository.
- 
-I do not have a workaround.  The only solution I was able to get to work was to move the dependencies to gemspec file.
-* This should kick off a build.  Had to go to my page and turn on Travis for the project that I want it to run.
-** [https://travis-ci.org/repositories|https://travis-ci.org/repositories]
-** click your name in top right corner
-** click the name of the Repository on the left where the project lives.
-** click the On/Off slider for the project
-* Follow Step 4 in Getting Started documentation\\
- 
-** check in .travis.yml to github
-** touch any other file and check it into github\\
- 
-
-Add Badge
-
-* Edit README.md and add something like...
-#  [![Build Status](https://travis-ci.org/_REPOSITORY_/_PROJECT_.png?branch=master)](https://travis-ci.org/_REPOSITORY_/_PROJECT_) 
-[![Build Status](https://travis-ci.org/ld4l/open_annotation_rdf.png?branch=master)](https://travis-ci.org/ld4l/open_annotation_rdf) 
-
- 
-
-----
-
-h4. Coveralls Badge - Status of Test Coverage
-
-Reference:  [Coveralls|https://coveralls.io/] -- [Ruby Instructions|https://coveralls.zendesk.com/hc/en-us/articles/201769485-Ruby-Rails]
-
-One Time Configuration
-
-* Allow READONLY access from github to Coveralls  (not sure where at Coveralls website I did this) -- user:email
-* Can revote at...  [https://github.com/settings/applications|https://github.com/settings/applications]
-
-Configure Badge
-
-* Setup Travis for the project first
-* Add gem
-  spec.add_development_dependency('coveralls')
-* Edit spec/spec_helper.rb and require coveralls
-# MUST BE FIRST CODE AT TOP OF FILE SPEC_HELPER
-require 'coveralls'
-Coveralls.wear!
-* Add .coveralls.yml
-service_name: travis-ci
-* [https://coveralls.io/repos/new|https://coveralls.io/repos/new]
-* click button to Sync Repositories     {color:#FF0000}*!!! NOTHING HAPPENS !!!*{color} 
-** {color:#FF0000}{color:#333333}If you don't get a list of repos/projects, then you may need to go to the repo in github and change your visibility to public.{color}{color} 
-*** {color:#003366}{color:#000000}Go to the main page for the repo (ex. [https://github.com/ld4l|https://github.com/ld4l]){color}{color:#333333}\\
-{color}{color}
-*** {color:#333333}Click the People link on the right hand side just above the thumbnails of some of the members. (ex. [https://github.com/orgs/ld4l/people|https://github.com/orgs/ld4l/people])\\
-{color}
-*** {color:#333333}Find you name in the list and change the marker on the right from private to public.\\
-{color}
-
-{color:#333333}Add Badge{color}
-
-* Edit README.md and add something like...
-#  [![Coverage Status](https://coveralls.io/repos/_REPOSITORY_/_PROJECT_/badge.png?branch=setup_coveralls)](https://coveralls.io/r/_REPOSITORY_/_PROJECT_?branch=setup_coveralls)
-[![Coverage Status](https://coveralls.io/repos/ld4l/open_annotation_rdf/badge.png?branch=setup_coveralls)](https://coveralls.io/r/ld4l/open_annotation_rdf?branch=setup_coveralls)
-
- 
-
-----
-
-h4. VersionEye Badge - Status of Dependencies
-
-Reference: [Version Eye|https://www.versioneye.com/]
-
-One Time Configuration
-
-* Allow READONLY access from github to VersionEye  (not sure where at VersionEye website I did this) -- [user:email|http://useremail]
-* Can revote at...  [https://github.com/settings/applications|https://github.com/settings/applications]
-
-Configure Badge
-
-* Add project to VersionEye at: [https://www.versioneye.com/user/projects/github_repositories|https://www.versioneye.com/user/projects/github_repositories]   *{color:#FF0000}!!! NO GITHUB REPOS OR PROJECTS LISTED !!!{color}* 
-** {color:#333333}I think it should have listed all my github repos or projects and I could select this to turn it on for{color}
-** {color:#333333}It had a way to add a url to a Gemfile, which I did for the open_annotation_rdf Gemfile, but that only checks out ActiveTriples.  I didn't see a way to add gemspec files.  This seems like the wrong way to go anyway.  Seems like the github integration should allow me to simply point to the repo/project.{color}
-** {color:#333333}??? Do I have permissions to any repo/projects???  Is this why they don't show up when I sync with github?\\
-{color}
-
-Add Badge
-
-* Edit  README.md and add something like ...\\
-
-#  [![Dependency Status](https://www.versioneye.com/ruby/_REPOSITORY_-_PROJECT_/0.0.4/badge.svg)](https://www.versioneye.com/ruby/_REPOSITORY_-_PROJECT_/0.0.4)
-[![Dependency Status](https://www.versioneye.com/ruby/ld4l-open_annotation_rdf/0.0.4/badge.svg)](https://www.versioneye.com/ruby/ld4l-open_annotation_rdf/0.0.4)
-
-
-
-\\ \\
-\\
-
-
-\\
-
-
-----
-
-h4. Gem Version -  Shows version of latest release
-
-Reference:[http://badge.fury.io/|http://badge.fury.io/]
-
-One Time Configuration
-
-_None_
-
-Configure Badge
-
-_None_
-
-Add Badge
-
-_Edit  README.md and add something like ..._
- 
-## [![Gem Version](https://badge.fury.io/rb/_REPOSITORY_-_PROJECT_.svg)](http://badge.fury.io/rb/_REPOSITORY_-_PROJECT_)
-[![Gem Version](https://badge.fury.io/rb/ld4l-open_annotation_rdf.svg)](http://badge.fury.io/rb/ld4l-open_annotation_rdf)
- 
