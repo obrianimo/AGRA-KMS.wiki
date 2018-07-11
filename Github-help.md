@@ -2,15 +2,10 @@
 
 *Assumes GIT is already setup and ready to go.*
 
-
-
 ----
 
- 
 
-----
-
-h3. Reverting mistakes
+### Reverting mistakes
 
 Reverting a single mistake...
 git log
@@ -27,9 +22,7 @@ git reset --hard origin/dev
 git reset --hard origin/sufia-integration
  
 
-h3. Keeping everything clean and happy
-
- 
+*** Keeping everything clean and happy
 
 Make sure master is up to date
 git checkout master
@@ -59,7 +52,7 @@ git commit --amend
 
 ----
 
-h3. Fetch vs. Pull & Merge vs. Rebase
+*** Fetch vs. Pull & Merge vs. Rebase
 
 Reference: [Fetch, Pull|https://help.github.com/articles/fetching-a-remote/]
 
@@ -89,9 +82,9 @@ git rebase master| * re-writes project history
 
 ----
 
-h3. Forking and syncing upstream
+*** Forking and syncing upstream
 
-h4. One time configuration of the upstream (the repo you forked) in your forked app
+**One time configuration of the upstream (the repo you forked) in your forked app**
 
 Ref: [https://help.github.com/articles/configuring-a-remote-for-a-fork/|https://help.github.com/articles/configuring-a-remote-for-a-fork/]
 $ git remote -v
@@ -107,7 +100,7 @@ upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
 upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
  
 
-h4. Syncing upstream changes in your forked app
+**Syncing upstream changes in your forked app**
 
 Ref: [https://help.github.com/articles/syncing-a-fork/|https://help.github.com/articles/syncing-a-fork/]
 git fetch upstream
