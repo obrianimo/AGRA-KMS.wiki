@@ -63,65 +63,7 @@ Just want to change the latest commit message?
 ```
 git commit --amend
 ``` 
-----
-
-### Fetch vs. Pull & Merge vs. Rebase
-
-Reference: [Fetch, Pull|https://help.github.com/articles/fetching-a-remote/]
-
-Reference: [Merge vs. Rebase|https://www.atlassian.com/git/tutorials/merging-vs-rebasing/conceptual-overview/]
-
-||Term||Definition||Comments||
-|fetch|git checkout my_branch\\
-git fetch remotename                    # remotename = origin\\ \\
-
-grabs all the new remote-tracking branches and tags _without_ merging those changes into your own branches| |
-|merge|git checkout my_branch\\
-git merge remotename/branchname    # remotename/branchname = origin/my_branch\\ \\
-
-combines your local changes with changes made by others| * creates new "merge commit" in my_branch
-* non-destructive|
-|pull|git checkout my_branch\\
-git commit                                         # commit before pull\\
-git pull remotename branchname     # pull - remotename=orgin branchname=my_branch\\
-git merge --abort                               # abort and reverse merge\\ \\
-
-SHORTCUT: git fetch and git merge| |
-|rebase|git checkout my_branch\\
-git rebase master| * re-writes project history
-* DO NOT USE ON MASTER BRANCH|
-
- 
-
-----
-
-### Forking and syncing upstream
-
-**One time configuration of the upstream (the repo you forked) in your forked app**
-
-Ref: [https://help.github.com/articles/configuring-a-remote-for-a-fork/|https://help.github.com/articles/configuring-a-remote-for-a-fork/]
-$ git remote -v
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-
-$ git remote add upstream https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git 
-
-$ git remote -v
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (fetch)
-origin  https://github.com/YOUR_USERNAME/YOUR_FORK.git (push)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (fetch)
-upstream  https://github.com/ORIGINAL_OWNER/ORIGINAL_REPOSITORY.git (push)
- 
-
-**Syncing upstream changes in your forked app**
-
-Ref: [https://help.github.com/articles/syncing-a-fork/|https://help.github.com/articles/syncing-a-fork/]
-git fetch upstream
-git checkout master        # or branch for PR if you don't want to merge directly into master
-git merge upstream/master  # same no matter which branch you checked out/created
-
-_now push to github the usual way_ 
-----
+---- 
 
 ### Create a new local git repository
 
@@ -164,25 +106,27 @@ $ git tag -l
 
 ### Creating branches
 
-Adding a branch on localhost
+_Adding a branch on localhost_
+```
 $ git branch __NEW_BRANCH_NAME__
 $ git branch v2.0_bugs
- 
+``` 
 
- Switching branches
+_Switching branches_
 
-Switching to a different branch on localhost
+_Switching to a different branch on localhost_
+```
 $ git checkout __LOCAL_BRANCH_TO_MAKE_ACTIVE__
 $ git checkout v2.0_dev
 $ git branch
   master
   v1.1_bugs
 * v2.0_dev
-NOTE: * means that v2.0_dev is now the active branch in the local git repository.  Any new commits will go to the active branch.
+```
+_NOTE: * means that v2.0_dev is now the active branch in the local git repository.  Any new commits will go to the active branch._ 
 
- 
-
- OR Add and Switch in one command
+_OR Add and Switch in one command
+```
 $ git branch
 * master
 $ git checkout -b _LOCAL_BRANCH_TO_ADD_AND_MAKE_ACTIVE_
@@ -190,62 +134,62 @@ $ git checkout -b v2.0_dev
 $ git branch
   master
 * v2.0_dev
- 
+``` 
 
- Switching to a remote branch
+_Switching to a remote branch_
+```
 $ git checkout -b _LOCAL_BRANCH_NAME_ --track _REMOTE_REPO_NAME_/_REMOTE_BRANCH_NAME_
 $ git checkout -b fix_15_put_sensitive_data_in_env --track origin/fix_15_put_sensitive_data_in_env
- 
+``` 
 
-  Switching to a remote tag
+_Switching to a remote tag_
+```
 $ git checkout tags/_REMOTE_TAG_NAME_ -b _LOCAL_BRANCH_NAME_
 $ git checkout tags/9.7.0 -b 9.7.0_bug_fixes
- 
+``` 
 
- Switching to a commit
+_Switching to a specific commit_
+```
 $ git checkout -b _LOCAL_BRANCH_NAME_TO_CREATE_ _COMMIT_ID_FROM_GITHUB_
 $ git checkout -b esmis_pinned ea3d5ed039edd6d4a07cc41bd09eb58edd1f2b3a
- 
+``` 
 
- Pushing to a branch
-
-  Pushing changes to branch in github
+_Pushing to a branch_ 
 
 *Reference:* [git push|https://git-scm.com/docs/git-push]
 
- 
+``` 
 $ git push __REMOTE_REPO_NAME__   __LOCAL_BRANCH_TO_PUSH__
 $ git push github v2.0_dev
- 
+``` 
 
- Pulling from a branch
-
-  Pulling a branch from github
-
+_Pulling from a branch_ 
+```
 Same steps as pulling master from github.  Except the last step...
 $ git pull __REMOTE_REPO_NAME__   __REMOTE_BRANCH_TO_PULL__
 $ git pull github v2.0_dev
- 
+``` 
 
- Merge changes into local branch
+_Merge changes into local branch_
 
-  Merge changes in master into my branch
+_Merge changes in master into my branch_
 
-Make sure master is up to date. 
+_Make sure master is up to date. 
 
 * Use checkout to get the master from the local git repository
 * Use branch to confirm in correct branch
 * Use pull to merge master in remote github repository into the local working copy of master
 * Use push to move all local commits to the remote github repository
+```
 $ git checkout master
 $ get branch
 * master
   v1.1_bugs
   v2.0_dev
 $ git pull github master
-
-Switch to repository you are merging master changes into and merge
-
+```
+_Switch to repository you are merging master changes into and merge_
+```
 * Use checkout to switch to branch receiving the merge
 * Use branch to confirm in correct branch
 * Use merge to merge master into active repository (i.e., v2.0_dev)
@@ -255,18 +199,19 @@ $ git branch
   v1.1_bugs
 * v2.0_dev
 $ git merge master
-
-NOTE: If there are no conflicts, it merges changes in master into the active branch which is v2.0_dev.  Conflicts get markers representing the conflicts in the offending files, which need to be resolved by hand in an editor.
+```
+_NOTE: If there are no conflicts, it merges changes in master into the active branch which is v2.0_dev.  Conflicts get markers representing the conflicts in the offending files, which need to be resolved by hand in an editor._
 
  
 
-  Making a Pull Request
+_Making a Pull Request_
 
-Create the new branch in which to work...
+_Create the new branch in which to work..._
 
 * Clone master from github OR checkout if already cloned to local git repository.
 * Pull to sync github master and local master. (Resolve any conflicts. push and pull if needed)
 * Create a branch in the local git repository from local master branch.
+```
 $ git checkout master
 $ git branch
 * master
@@ -280,26 +225,25 @@ $ git branch
   v1.1_bugs
   v2.0_dev
 * v2.1_dev
-
-Make changes to branch.
+```
+_Make changes to branch._
 
 * Write tests.
 * Code.
 * Run tests.
 * When all tests pass...
 
-Follow steps for merging master into the branch to make sure master hasn't changed.  Resolve conflicts if needed.  push and pull if needed.
+_Follow steps for merging master into the branch to make sure master hasn't changed.  Resolve conflicts if needed.  push and pull if needed._
 
-Push new branch to github
+_Push new branch to github_
+```
 $ git push github v2.1_dev
- 
+``` 
 
-In github, create pull request
+_Log in to github, create pull request_
 
 * Go to main page for project.
 * Use pull down for branches to select the new branch (e.g. v2.1_dev)
 * Click big green button "Compare and Pull Request"
 * On next page, fill in description and click big green button "Make pull request"
 * Verify tests complete and pass
-
-----
