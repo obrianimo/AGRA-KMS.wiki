@@ -1,5 +1,5 @@
 ----
-*A few useful tip on using GitHub.*
+*A few useful tips on using GitHub.*
 ----
 ## Cloning a Repository
 This is used to copy from a github repository to your local macche
@@ -80,7 +80,7 @@ $ git init .
 
 _Listing branches__
 
-  List all branches on localhost
+_List all branches on localhost_
 ```
 $ git branch
 * master
@@ -90,7 +90,7 @@ NOTE: * means that master is the active branch in the local git repository.  An
 ```
  
 
- Listing all branches on remote
+_Listing all branches on remote_
 ```
 $ git ls-remote --heads <remote-name>
 $ git ls-remote --heads origin
@@ -99,7 +99,7 @@ ab079b4e6caf22b4a52475df5152f6f6026d3cb2    refs/heads/fix_15_put_sensitive_data
 584917d29b8b556d5e4ca3808eed18f21b689391    refs/heads/master
 ``` 
 
- Listing all tags on remote
+_Listing all tags on remote_
 ```
 $ git tag -l
 ``` 
