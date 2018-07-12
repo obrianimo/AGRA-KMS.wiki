@@ -94,9 +94,6 @@ _Listing all branches on remote_
 ```
 $ git ls-remote --heads <remote-name>
 $ git ls-remote --heads origin
-d83fc4d63484c4e8ca62793d3eb14f4c3dce74c7    refs/heads/development
-ab079b4e6caf22b4a52475df5152f6f6026d3cb2    refs/heads/fix_15_put_sensitive_data_in_env
-584917d29b8b556d5e4ca3808eed18f21b689391    refs/heads/master
 ``` 
 
 _Listing all tags on remote_
