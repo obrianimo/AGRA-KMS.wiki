@@ -92,8 +92,8 @@ NOTE: * means that master is the active branch in the local git repository.  An
 
 _Listing all tags on remote_
 ```
-$ git tag -l
-``` 
+git tag -l
+```
 
 ### Creating branches
 
