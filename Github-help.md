@@ -101,7 +101,7 @@ _Adding a branch on localhost_
 ```
 $ git branch __NEW_BRANCH_NAME__
 $ git branch v2.0_bugs
-``` 
+```
 
 _Switching branches_
 
@@ -125,41 +125,41 @@ $ git checkout -b v2.0_dev
 $ git branch
   master
 * v2.0_dev
-``` 
+```
 
 _Switching to a remote branch_
 ```
 $ git checkout -b _LOCAL_BRANCH_NAME_ --track _REMOTE_REPO_NAME_/_REMOTE_BRANCH_NAME_
 $ git checkout -b fix_15_put_sensitive_data_in_env --track origin/fix_15_put_sensitive_data_in_env
-``` 
+```
 
 _Switching to a remote tag_
 ```
 $ git checkout tags/_REMOTE_TAG_NAME_ -b _LOCAL_BRANCH_NAME_
 $ git checkout tags/9.7.0 -b 9.7.0_bug_fixes
-``` 
+```
 
 _Switching to a specific commit_
 ```
 $ git checkout -b _LOCAL_BRANCH_NAME_TO_CREATE_ _COMMIT_ID_FROM_GITHUB_
 $ git checkout -b esmis_pinned ea3d5ed039edd6d4a07cc41bd09eb58edd1f2b3a
-``` 
+```
 
 _Pushing to a branch_ 
 
 *Reference:* [git push|https://git-scm.com/docs/git-push]
 
-``` 
+```
 $ git push __REMOTE_REPO_NAME__   __LOCAL_BRANCH_TO_PUSH__
 $ git push github v2.0_dev
-``` 
+```
 
 _Pulling from a branch_ 
 ```
 Same steps as pulling master from github.  Except the last step...
 $ git pull __REMOTE_REPO_NAME__   __REMOTE_BRANCH_TO_PULL__
 $ git pull github v2.0_dev
-``` 
+```
 
 _Merge changes into local branch_
 
@@ -191,9 +191,7 @@ $ git branch
 * v2.0_dev
 $ git merge master
 ```
-_NOTE: If there are no conflicts, it merges changes in master into the active branch which is v2.0_dev.  Conflicts get markers representing the conflicts in the offending files, which need to be resolved by hand in an editor._
-
- 
+_NOTE: If there are no conflicts, it merges changes in master into the active branch which is v2.0_dev.  Conflicts get markers representing the conflicts in the offending files, which need to be resolved by hand in an editor._ 
 
 _Making a Pull Request_
 
@@ -229,7 +227,7 @@ _Follow steps for merging master into the branch to make sure master hasn't chan
 _Push new branch to github_
 ```
 $ git push github v2.1_dev
-``` 
+```
 
 _Log in to github, create pull request_
 
