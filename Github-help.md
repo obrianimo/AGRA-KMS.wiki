@@ -88,13 +88,7 @@ $ git branch
   v2.0_dev
 NOTE: * means that master is the active branch in the local git repository.  Any changes will go to the active branch.
 ```
- 
-
-_Listing all branches on remote_
-```
-$ git ls-remote --heads <remote-name>
-$ git ls-remote --heads origin
-``` 
+ 
 
 _Listing all tags on remote_
 ```
