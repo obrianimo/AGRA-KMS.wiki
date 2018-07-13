@@ -1,5 +1,9 @@
 Welcome to the AGRA-KMS wiki!
 
-[How to change background image](https://github.com/obrianimo/AGRA-KMS/wiki/How-To-Change-Background-Image)
+This page contains links to Wiki pages which explain how to do various maintenance tasks on the AGRA KMS system
 
-[Github Help](https://github.com/obrianimo/AGRA-KMS/wiki/Github-help)
+* [How to change background image](https://github.com/obrianimo/AGRA-KMS/wiki/How-To-Change-Background-Image)
+
+* [Github Help](https://github.com/obrianimo/AGRA-KMS/wiki/Github-help)
+
+* [How to add new user to AGRA KMS server](https://github.com/obranimo/AGRA-KMS/How-to-add-a-user-to-AGRA-KMS-server)
