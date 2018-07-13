@@ -6,4 +6,4 @@ This page contains links to Wiki pages which explain how to do various maintenan
 
 * [Github Help](https://github.com/obrianimo/AGRA-KMS/wiki/Github-help)
 
-* [How to add new user to AGRA KMS server](https://github.com/obranimo/AGRA-KMS/How-to-add-a-user-to-AGRA-KMS-server)
+* [How to add new user to AGRA KMS server](https://github.com/obrianimo/AGRA-KMS/How-to-add-a-user-to-AGRA-KMS-server)
