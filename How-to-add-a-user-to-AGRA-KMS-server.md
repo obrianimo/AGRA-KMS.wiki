@@ -13,6 +13,6 @@ sudo adduser sylvester
 ```
 Add user to agra_admin group
 ```
-usermod -a -G _USERNAME_ agra_admin # example: replace _USERNAME_ with actual user name
-usermod -a -G sylvester agra_admin
+sudo usermod -a -G _USERNAME_ agra_admin # example: replace _USERNAME_ with actual user name
+sudo usermod -a -G sylvester agra_admin
 ```
