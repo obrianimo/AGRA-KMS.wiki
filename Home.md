@@ -8,4 +8,4 @@ This page contains links to Wiki pages which explain how to do various maintenan
 
 * [How to add new user to AGRA KMS server](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-add-a-user-to-AGRA-KMS-server)
 
-* [How to edit About and Help pages](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-edit-help-pages)
+* [How to edit About and Help pages](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-edit-About-and-Help-pages)
