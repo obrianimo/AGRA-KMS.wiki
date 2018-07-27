@@ -17,6 +17,7 @@ A few useful external documentation pages
 * [Connecting to AWS with Putty](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/putty.html?icmpid=docs_ec2_console)
 * [Using Putty to connect to EC2 instance](https://linuxacademy.com/howtoguides/posts/show/topic/17385-use-putty-to-access-ec2-linux-instances-via-ssh-from-windows)
 * [How to automate EC2 backup](https://n2ws.com/blog/how-to-guides/automate-amazon-ec2-instance-backup)
+* [Using a Load Balancer for port forwarding](https://medium.com/tfogo/how-to-serve-your-website-on-port-80-or-443-using-aws-load-balancers-a3b84781d730)
 
 ### Github
 
