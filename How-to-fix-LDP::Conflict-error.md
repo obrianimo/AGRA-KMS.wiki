@@ -9,6 +9,28 @@ that once the error occurs, documents can't be uploaded until the conflict is cl
 
 ### How to clean up the repository
 
+There are two methods for cleaning up the repository.  Heres is the simplest.
+
+1. Connect to the agra kms system using ssh, for example:
+
+`ssh obrianimo@ec2-54-243-0-214.compute-1.amazonaws.com`
+
+2. Go to the directory for the application:
+
+`cd /cul/web/agra-kms.agra.org/rails-app/agra-kms/`
+
+3.  Run rails console
+`rails c`
+
+4.  Enter the following at the prompt:
+`[::Noid::Rails::Service.new.minter.mint, ::Noid::Rails::Service.new.minter.mint]`
+
+There will be lots of output and at the end disylay an array with two "ids"
+
+5.  Type "exit" at the prompt, then try uploading another documetn
+
+Alternatively, the following will also clean up the repository.
+
 First, you need to identify which resource is causing the conflict.  A modification of the code which creates a new resource has been modified such that if a LDP::Conflict occurs the error screen will display the URL of the resource in the repository causing the conflict.  For example:
 
 Can't call create on an existing resource **http://localhost:8080/fedora/rest/dev/1g/05/fb/63/1g05fb638**
