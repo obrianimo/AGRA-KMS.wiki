@@ -53,5 +53,7 @@ After executing these two commands, try to upload a document (preferably to a Us
 
 # Permanently stopping the error
 
-Unfortunately, while the general cause of the problem has been identified, the developers of the software in which the error occurs have not yet provided a permanent fix.  They are aware of the issue, however and hopefully we'll see a patch soon
+Unfortunately, while the general cause of the problem has been identified, the developers of the software in which the error occurs have not yet provided a permanent fix.  They are aware of the issue, however and hopefully we'll see a patch soon.
+
+The kms.agra.org server has been updated to use sidekiq for job control which seems to have eliminated this error though there still may be some conditions which result in a LDP::Conflict error that we are not aware of.
 
