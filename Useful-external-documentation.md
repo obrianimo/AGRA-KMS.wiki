@@ -5,6 +5,7 @@ A few useful external documentation pages
 * [Basic Ruby on Rails Tutorial](http://guides.rubyonrails.org/)
 * [Rails MVC Tutorial](https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm)
 * [Ruby Version Manager (rvm)](https://rvm.io/rvm/install)
+* [Installing Ruby on AWS Linux](https://gist.github.com/josnidhin/2822114)
 * [Introduction to Embedded Ruby Templates (erb)](https://www.stuartellis.name/articles/erb/)
 * [Rails Routing](https://guides.rubyonrails.org/v3.2.9/routing.html)
 
