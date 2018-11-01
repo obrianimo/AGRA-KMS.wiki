@@ -3,8 +3,9 @@ A few useful external documentation pages
 ### Ruby and Ruby on Rails
 
 * [Basic Ruby on Rails Tutorial](http://guides.rubyonrails.org/)
-* [Rails MVC Tutoria](https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm)
+* [Rails MVC Tutorial](https://www.tutorialspoint.com/ruby-on-rails/rails-framework.htm)
 * [Ruby Version Manager (rvm)](https://rvm.io/rvm/install)
+* [Introduction to Embedded Ruby Templates (erb)](https://www.stuartellis.name/articles/erb/)
 
 ### Samvera/Hyrax
 
