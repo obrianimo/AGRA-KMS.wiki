@@ -41,3 +41,8 @@ git commit -m "reason for change" somefile.txt
  
 ### Go to the github site and create a pull request
 Select the "New Pull Request" button as shown on the image below
+[[images/NewPullRequest.png]]
+
+[[images/ComparingChanges.png]]
+
+[[images/OpenPR.png]]
