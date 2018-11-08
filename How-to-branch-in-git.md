@@ -1,4 +1,4 @@
-# How to branch in git
+
 
 This page describes out to create a branch for changes to the obrianimo/AGRA-KMS repository
 
@@ -6,7 +6,8 @@ This page describes out to create a branch for changes to the obrianimo/AGRA-KMS
 
 ### Check to see which branch you are running on
 `git branch`
-If it does not show that you are on the master branch, enter the following two commands
+
+If it does not show that you are on the master branch, enter the following two commands:
 ``` 
 git checkout master
 git pull origin master
