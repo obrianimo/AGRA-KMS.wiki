@@ -7,6 +7,14 @@ This page describes out to create a branch for changes to the obrianimo/AGRA-KMS
 ### Check to see which branch you are running on
 `git branch`
 
+This will show a list of branches in your local repository.  The current branch will show an asterisk in front of the active branch as follows:
+```
+Johns-MacBook-Pro-2: git branch
+* master
+  sidekiq
+Johns-MacBook-Pro-2:
+```
+
 If it does not show that you are on the master branch, enter the following two commands:
 ``` 
 git checkout master
