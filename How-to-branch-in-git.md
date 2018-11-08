@@ -17,16 +17,19 @@ Johns-MacBook-Pro-2:
 
 If it does not show that you are on the master branch, enter the following two commands:
 ``` 
-git checkout master
-git pull origin master
+git checkout master 
 ```
+Even if you are already on the master branch it is a very good idea to pull the latest code from github into your local repository with the following command
+
+`git pull origin master`
+
 ### Next, create a branch for your work.  
 The example below uses a branch called mypatch. Change that to represent the work that you will be doing.
 `git checkout -b mypatch`
 
 # Make your changes
 Edit the files that you need to change, then once done, add and commit the files to your local repository.  Do
-this for all of the files that you have changed (the example only show a file called somefile.txt.
+this for all of the files that you have changed (the example only show a file called somefile.txt).
 
 ```
 git add somefile.txt
