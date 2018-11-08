@@ -6,7 +6,7 @@ This page contains links to Wiki pages which explain how to do various maintenan
 
 * [How to change background image](https://github.com/obrianimo/AGRA-KMS/wiki/How-To-Change-Background-Image)
 
-* [Github Help](https://github.com/obrianimo/AGRA-KMS/wiki/Github-help)
+* [Github Help](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-branch-in-git)
 
 * [How to add new user to AGRA KMS server](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-add-a-user-to-AGRA-KMS-server)
 
