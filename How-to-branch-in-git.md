@@ -41,8 +41,17 @@ git commit -m "reason for change" somefile.txt
  
 ### Go to the github site and create a pull request
 Select the "New Pull Request" button as shown on the image below
+
 [[images/NewPullRequest.png]]
+
+This page will allow you to create a Pull Request which will merge your branch (shown as "test" in the image) with the master branch.  Select the "base fork" box and make sure that it has "obrianimo/AGRA-KMS" and the select your branch name for the box on the right.  If all goes well you will see a "Able to Merge" message in green.  Then select, "Create Pull Request"
 
 [[images/ComparingChanges.png]]
 
+On the Open a Pull Request page, Enter in a message in the Pull Request title and a comment if desired, then click on "Create Pull Request"
+
 [[images/OpenPR.png]]
+
+###  Merge the Pull Request to Master
+
+content to be added
