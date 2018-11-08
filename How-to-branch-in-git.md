@@ -1,20 +1,8 @@
-# check out the dev branch, so that we branch from that
-git checkout dev
-
-# create a local branch for the fix of feature
-# if it is a bug, prefix with fix, otherwise, prefix with "feature"
-git checkout -b fix-66_batch_private dev
-
-#
-# make code changes, when code is complete, stage locally
-git commit -am "Fix 66 - Make permission form default to private visibility for batch edit"
-
-
+# How to branch in git
 
 This page describes out to create a branch for changes to the obrianimo/AGRA-KMS repository
 
-
-#### Make sure that the code on your local machine is up to date
+## Make sure that the code on your local machine is up to date
 
 ### Check to see which branch you are running on
 `git branch`
