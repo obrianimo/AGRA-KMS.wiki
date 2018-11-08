@@ -4,7 +4,7 @@ This page describes out to create a branch for changes to the obrianimo/AGRA-KMS
 
 ### Make sure that the code on your local machine is up to date
 
-### Check to see which branch you are running on
+To check to see which branch you are running on, type:
 `git branch`
 
 This will show a list of branches in your local repository.  The current branch will show an asterisk in front of the active branch as follows:
