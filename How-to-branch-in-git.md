@@ -2,7 +2,7 @@
 
 This page describes out to create a branch for changes to the obrianimo/AGRA-KMS repository
 
-## Make sure that the code on your local machine is up to date
+### Make sure that the code on your local machine is up to date
 
 ### Check to see which branch you are running on
 `git branch`
@@ -40,4 +40,4 @@ git commit -m "reason for change" somefile.txt
 
  
 ### Go to the github site and create a pull request
- 
+Select the "New Pull Request" button as shown on the image below
