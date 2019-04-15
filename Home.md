@@ -15,3 +15,5 @@ This page contains links to Wiki pages which explain how to do various maintenan
 * [How to override functionality in the application](How-to-override-application-code-\(very-basic\))
 
 * [How to fix LDP::Conflict Error](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-fix-LDP::Conflict-error)
+
+* [How to Change Visibility of Uploaded Documents](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-Change-Visibility-of-Uploaded-Documents)
