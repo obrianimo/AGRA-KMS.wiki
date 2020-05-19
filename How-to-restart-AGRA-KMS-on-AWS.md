@@ -1,3 +1,5 @@
+### This is a work in progress
+
 Start Solr
 `/etc/init.d/solr start`
 
