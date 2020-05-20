@@ -82,12 +82,13 @@ run:
 
 expected results:
 
-```ec2-user 14828 14736  0 13:07 pts/0    00:00:00 grep --color=auto redis
-jaf30    15636     1  0 May19 ?        00:01:50 /usr/local/bin/redis-server 127.0.0.1:6379```
-
+```
+ec2-user 14828 14736  0 13:07 pts/0    00:00:00 grep --color=auto redis
+jaf30    15636     1  0 May19 ?        00:01:50 /usr/local/bin/redis-server 127.0.0.1:6379
+```
 
 **Start redis-server**
-``sh run-redis.sh``
+`sh run-redis.sh`
 
 ***
 
