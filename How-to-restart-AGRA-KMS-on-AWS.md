@@ -44,10 +44,16 @@ run:
 
 expected results:
 
-`
-Start redis-server and sidekiq
-``sh run-jobqueue.sh``
+```ec2-user 14828 14736  0 13:07 pts/0    00:00:00 grep --color=auto redis
+jaf30    15636     1  0 May19 ?        00:01:50 /usr/local/bin/redis-server 127.0.0.1:6379```
 
-Start rails
+
+**Start redis-server**
+``sh run-redis.sh``
+
+***
+
+**Start rails**
+
 `sh run-rails.sh`
 
