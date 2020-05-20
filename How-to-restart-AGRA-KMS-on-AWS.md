@@ -53,6 +53,19 @@ jaf30    15636     1  0 May19 ?        00:01:50 /usr/local/bin/redis-server 127.
 
 ***
 
+**Test Sidekiq**
+run: `ps -ef | grep sidekiq`
+
+expected results:
+
+```ec2-user  4300     1 56 13:28 pts/0    00:00:04 sidekiq 5.2.2 agra-kms [0 of 10 busy]```
+
+**Start Sidekiq**
+
+`sh run-sidekiq.sh`
+
+***
+
 **Start rails**
 
 `sh run-rails.sh`
