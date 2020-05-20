@@ -9,15 +9,25 @@ Start by going to the application directory and you must be logged in as ec2-use
 
 **Test Solr**
 
-run: `ps -ef | grep solr`
+run: `sudo service solr status`
 
 expected results:
 
-```tomcat   23399     1  0 May19 ?        00:00:52 /cul/local/jdk1.8.0_74/bin/java -server -Xms512m -Xmx512m -XX:NewRatio=3 -XX:SurvivorRatio=4 -XX:TargetSurvivorRatio=90 -XX:MaxTenuringThreshold=8 -XX:+UseConcMarkSweepGC -XX:+UseParNewGC -XX:ConcGCThreads=4 -XX:ParallelGCThreads=4 -XX:+CMSScavengeBeforeRemark -XX:PretenureSizeThreshold=64m -XX:+UseCMSInitiatingOccupancyOnly -XX:CMSInitiatingOccupancyFraction=50 -XX:CMSMaxAbortablePrecleanTime=6000 -XX:+CMSParallelRemarkEnabled -XX:+ParallelRefProcEnabled -XX:-OmitStackTraceInFastThrow -verbose:gc -XX:+PrintHeapAtGC -XX:+PrintGCDetails -XX:+PrintGCDateStamps -XX:+PrintGCTimeStamps -XX:+PrintTenuringDistribution -XX:+PrintGCApplicationStoppedTime -Xloggc:/cul/app/solr/server/logs/solr_gc.log -XX:+UseGCLogFileRotation -XX:NumberOfGCLogFiles=9 -XX:GCLogFileSize=20M -Dsolr.log.dir=/cul/app/solr/server/logs -Djetty.port=8983 -DSTOP.PORT=7983 -DSTOP.KEY=solrrocks -Duser.timezone=UTC -Djetty.home=/cul/app/solr/server -Dsolr.solr.home=/cul/app/solr/server/solr -Dsolr.data.home= -Dsolr.install.dir=/cul/app/solr -Dsolr.default.confdir=/cul/app/solr/server/solr/configsets/_default/conf -Xss256k -Dsolr.jetty.https.port=8983 -Dsolr.log.muteconsole -XX:OnOutOfMemoryError=/cul/app/solr/bin/oom_solr.sh 8983 /cul/app/solr/server/logs -jar start.jar --module=http```
+```
+Found 1 Solr nodes:
+
+Solr process 11450 running on port 8983
+{
+  "solr_home":"/cul/app/solr/server/solr",
+  "version":"7.1.0 84c90ad2c0218156c840e19a64d72b8a38550659 - ubuntu - 2017-10-13 16:15:59",
+  "startTime":"2020-05-19T13:48:59.290Z",
+  "uptime":"1 days, 0 hours, 35 minutes, 15 seconds",
+  "memory":"101 MB (%20.6) of 490.7 MB"}
+```
 
 **Start Solr**
 
-`/etc/init.d/solr start`
+`sudo service solr restart`
 
 ***
 
@@ -25,18 +35,43 @@ expected results:
 
 Fedora runs under the Tomcat web application server.  Run the following ps command to find the process which is running Tomcat
 
-run: `ps -ef | grep catalina`
+run: `sudo service tomcat status`
 
 expected result:
 
-`tomcat   23684     1  0 May19 ?        00:02:00 /cul/local/jdk1.8.0_74/bin/java -Djava.util.logging.config.file=/cul/app/apache-tomcat/conf/logging.properties -Djava.util.logging.manager=org.apache.juli.ClassLoaderLogManager -Dsun.java2d.opengl=false -Djava.awt.headless=true -Xmx256m -XX:MaxPermSize=256m -server -Xms2g -Xmx3g -Dfile.encoding=UTF-8 -Djava.awt.headless=true -Dfcrepo.modeshape.configuration=classpath:/config/file-simple/repository.json -Dfcrepo.home=/cul/data/fedora -XX:+UseParallelGC -XX:+UseAdaptiveSizePolicy -Dlog4j.configuration=/cul/app/apache-tomcat/lib/log4j.properties -Djava.endorsed.dirs=/cul/app/apache-tomcat/endorsed -classpath /cul/app/apache-tomcat/lib/cul/*:/cul/app/apache-tomcat/bin/bootstrap.jar:/cul/app/apache-tomcat/bin/tomcat-juli.jar -Dcatalina.base=/cul/app/apache-tomcat -Dcatalina.home=/cul/app/apache-tomcat -Djava.io.tmpdir=/cul/app/apache-tomcat/temp org.apache.catalina.startup.Bootstrap start``
-
-
+```
+Tomcat is running with pid: 11583.
+``` 
 
 **Start Fedora (runs under Tomcat)**
-``/etc/init.d/tomcat7 start``
+``sudo service tomcat restart`
 
 *** 
+
+**Test Mysqld**
+`sudo service mysqld status`
+
+expected result:
+
+```
+● mysqld.service - MySQL Server
+   Loaded: loaded (/usr/lib/systemd/system/mysqld.service; enabled; vendor preset: disabled)
+   Active: active (running) since Mon 2020-05-18 07:36:33 UTC; 2 days ago
+     Docs: man:mysqld(8)
+           http://dev.mysql.com/doc/refman/en/using-systemd.html
+ Main PID: 3637 (mysqld)
+   CGroup: /system.slice/mysqld.service
+           └─3637 /usr/sbin/mysqld --daemonize --pid-file=/var/run/mysqld/mysqld.pid
+
+May 18 07:36:32 ip-172-31-92-79.ec2.internal systemd[1]: Starting MySQL Server...
+May 18 07:36:33 ip-172-31-92-79.ec2.internal systemd[1]: Started MySQL Server.
+```
+
+**Start Mysqld**
+`sudo service mysqld restart`
+
+***
+
 
 **Test Redis**
 run:
