@@ -40,7 +40,11 @@ expected result:
 
 **Test Redis**
 run:
-`ps -ef | grep redis
+`ps -ef | grep redis`
+
+expected results:
+
+`
 Start redis-server and sidekiq
 ``sh run-jobqueue.sh``
 
