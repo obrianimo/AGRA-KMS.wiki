@@ -44,11 +44,13 @@ Tomcat is running with pid: 11583.
 ``` 
 
 **Start Fedora (runs under Tomcat)**
-``sudo service tomcat restart`
+
+`sudo service tomcat restart`
 
 *** 
 
 **Test Mysqld**
+
 `sudo service mysqld status`
 
 expected result:
@@ -68,6 +70,7 @@ May 18 07:36:33 ip-172-31-92-79.ec2.internal systemd[1]: Started MySQL Server.
 ```
 
 **Start Mysqld**
+
 `sudo service mysqld restart`
 
 ***
@@ -89,6 +92,7 @@ jaf30    15636     1  0 May19 ?        00:01:50 /usr/local/bin/redis-server 127.
 ***
 
 **Test Sidekiq**
+
 run: `ps -ef | grep sidekiq`
 
 expected results:
@@ -100,6 +104,14 @@ expected results:
 `sh run-sidekiq.sh`
 
 ***
+
+**Test Application (runs under puma)**
+
+`ps -ef | grep puma`
+
+expected result:
+
+`jaf30    12848     1  0 May19 ?        00:09:53 puma 3.11.4 (tcp://0.0.0.0:3000) [agra-kms]`
 
 **Start rails**
 
