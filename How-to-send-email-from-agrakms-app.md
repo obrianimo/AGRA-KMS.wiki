@@ -8,19 +8,19 @@ https://console.aws.amazon.com/ses/
 
 email-smtp.us-east-1.amazonaws.com
 
-2. Create SES credentials as described here:
+3. Create SES credentials as described here:
 
 https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-credentials.html
 
-3. After the User SMTP Security Credentials have been created, click the  Download the credentials button to save the credentials on your system in a .csv file
+4. After the User SMTP Security Credentials have been created, click the  Download the credentials button to save the credentials on your system in a .csv file
 
-4.  Add Environment variables to the config/local_env.yml file in the application. 
+5.  Add Environment variables to the config/local_env.yml file in the application. 
  
 SMTP_ADDRESS:           'email-smtp.us-east-1.amazonaws.com' # use the value from the SMTP Server Name
 SMTP_USER_NAME:         'USERNAME' # use the value SMTP Username from the credentials csv file
 SMTP_PASSWORD:          '###' # use the value from SMTP Password from the credentials csv file.
 
-5. Modify the config/enviroments/development.rb file. Replace any properties which define properties for config.action_mailer with the following:
+6. Modify the config/enviroments/development.rb file. Replace any properties which define properties for config.action_mailer with the following:
 
 ```
 config.action_mailer.delivery_method = :smtp
@@ -39,7 +39,7 @@ config.action_mailer.delivery_method = :smtp
   }
 ```
 
-6.  Modify the config/initializers/devise.rb file.  Change the following line such that it has a valid email address.
+7.  Modify the config/initializers/devise.rb file.  Change the following line such that it has a valid email address.
 
 config.mailer_sender = 'no-reply@agra.org'
 
