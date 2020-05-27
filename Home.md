@@ -19,3 +19,5 @@ This page contains links to Wiki pages which explain how to do various maintenan
 * [How to Change Visibility of Uploaded Documents](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-Change-Visibility-of-Uploaded-Documents)
 
 * [How to restart KMS application on AWS](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-restart-AGRA-KMS-on-AWS)
+
+* [How to send email from the AGRA KMS application](https://github.com/obrianimo/AGRA-KMS/wiki/How-to-send-email-from-agrakms-app)
