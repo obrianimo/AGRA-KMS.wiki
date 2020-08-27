@@ -1,10 +1,10 @@
-In order to use the Forgot Your Password features the Agra KMS application must be able to send email to users.  That features is implemented using Amazon SES and this page describes how that was set up.
+In order to use the Forgot Your Password features the Agra KMS application must be able to send email to users.  That features is implemented using Amazon SES (Simple Email Service) and this page describes how that was set up.
 
 1. Login to Amazon Webservices Console Simple Email Service page using your IAM credentials
 
 https://console.aws.amazon.com/ses/ 
 
-2. Select the SMTP Settings link ant note the Server Name, for example:
+2. Select the SMTP Settings link and note the Server Name, for example:
 
 email-smtp.us-east-1.amazonaws.com
 
@@ -44,7 +44,12 @@ config.action_mailer.delivery_method = :smtp
 
 config.mailer_sender = 'no-reply@agra.org'
 
-Initially the Amaazon SES instance is set up using the Sandbox.  This only allows sending mail to verified emails addresses. A request was made to update the Amazon SES Sending Limit.  Once that is in place the application will be able to send mail to any valid user of the AGRA KMS system.
+change to:
+
+config.mailer_sender = 'kms@agra.org'
+
+Initially the Amaazon SES instance is set up using the Sandbox.  This only allows sending mail to verified emails addresses. A request was made to update the Amazon SES Sending Limit.  Once that is in place the application will be able to send mail to any valid user of the AGRA KMS system.  Use this page to create and verify an email address: [https://console.aws.amazon.com/ses/home?region=us-east-1#verified-senders-email:](https://console.aws.amazon.com/ses/home?region=us-east-1#verified-senders-email:)
+
 
 
 
