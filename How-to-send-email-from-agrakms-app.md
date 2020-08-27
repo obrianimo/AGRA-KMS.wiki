@@ -15,10 +15,11 @@ https://docs.aws.amazon.com/ses/latest/DeveloperGuide/smtp-credentials.html
 4. After the User SMTP Security Credentials have been created, click the  Download the credentials button to save the credentials on your system in a .csv file
 
 5.  Add Environment variables to the config/local_env.yml file in the application. 
- 
+``` 
 SMTP_ADDRESS:           'email-smtp.us-east-1.amazonaws.com' # use the value from the SMTP Server Name
 SMTP_USER_NAME:         'USERNAME' # use the value SMTP Username from the credentials csv file
 SMTP_PASSWORD:          '###' # use the value from SMTP Password from the credentials csv file.
+```
 
 6. Modify the config/enviroments/development.rb file. Replace any properties which define properties for config.action_mailer with the following:
 
