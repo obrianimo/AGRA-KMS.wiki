@@ -118,3 +118,22 @@ expected result:
 
 `sh run-rails.sh`
 
+**To Stop and Restart the Application**
+
+It might be necessary in some cases to stop and restart the application from the command line, for example, after making a configuration change. Do the following.
+
+1. Get the pid of the puma instance that is running:
+
+`ps -ef | grep puma`
+
+expected result:
+
+`jaf30    12848     1  0 May19 ?        00:09:53 puma 3.11.4 (tcp://0.0.0.0:3000) [agra-kms]`
+
+2. Use the "kill" command to stop that pid:
+
+`kill -9 12848`
+
+3. Restart the application:
+
+`sh run-rails.sh`
