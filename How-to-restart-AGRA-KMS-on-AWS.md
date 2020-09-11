@@ -118,6 +118,8 @@ expected result:
 
 `sh run-rails.sh`
 
+***
+
 **To Stop and Restart the Application**
 
 It might be necessary in some cases to stop and restart the application from the command line, for example, after making a configuration change. Do the following.
