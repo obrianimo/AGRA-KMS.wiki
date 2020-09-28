@@ -14,8 +14,8 @@ Note: Configuration files (located in the /config directory) and scripts, such a
 
 app/assets/stylesheets/application.scss
                     ../hyrax.scss
-```
-```app/controllers/application_controller.rb
+
+app/controllers/application_controller.rb
              ../catalog_controller.rb
 ```
 ## Files created specifically for the KMS
@@ -97,7 +97,8 @@ app/views/users/*
 ```
 ## Hyrax application files that were customized for the KMS
 
-```app/controllers/hyrax/datasets_controller.rb
+```
+app/controllers/hyrax/datasets_controller.rb
                    ../generic_works_controller.rb
                    ../homepage_controller.rb
                    ../images_controller.rb
