@@ -13,9 +13,11 @@ Note: Configuration files (located in the /config directory) and scripts, such a
 app/assets/javascript/application.js
 
 app/assets/stylesheets/application.scss
-../hyrax.scss
+
+                    ../hyrax.scss
 
 app/controllers/application_controller.rb
+
              ../catalog_controller.rb
 
 ## Files created specifically for the KMS
