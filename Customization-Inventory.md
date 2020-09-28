@@ -10,11 +10,11 @@ Note: Configuration files (located in the /config directory) and scripts, such a
 
 ## Files generated when the app is created
 
-app/assets/javascript/application.js
+```app/assets/javascript/application.js
 
 app/assets/stylesheets/application.scss
                     ../hyrax.scss
-
+```
 app/controllers/application_controller.rb
              ../catalog_controller.rb
 
