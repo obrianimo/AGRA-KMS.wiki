@@ -13,7 +13,6 @@ A few useful external documentation pages
 
 * [Samvera/Hyrax github repository](https://github.com/samvera/hyrax)
 * [A Guide for the Samvera Community](https://samvera.github.io/)
-* [Dive Deeper into Hyrax](https://samvera.github.io/dive-deeper.html)
 * [Hyrax Github page - Quickstart guide](https://github.com/samvera/hyrax#quickstart)
 * Samvera Community Slack channel: samvera.slack.com
 
