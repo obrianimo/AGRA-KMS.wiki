@@ -22,6 +22,7 @@ A few useful external documentation pages
 * [Using Putty to connect to EC2 instance](https://linuxacademy.com/howtoguides/posts/show/topic/17385-use-putty-to-access-ec2-linux-instances-via-ssh-from-windows)
 * [How to automate EC2 backup](https://n2ws.com/blog/how-to-guides/automate-amazon-ec2-instance-backup)
 * [Using a Load Balancer for port forwarding](https://medium.com/tfogo/how-to-serve-your-website-on-port-80-or-443-using-aws-load-balancers-a3b84781d730)
+* [Troubleshooting 503 errors with load balancer](https://aws.amazon.com/premiumsupport/knowledge-center/503-error-classic/)
 
 ### Github
 
