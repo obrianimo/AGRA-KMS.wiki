@@ -139,3 +139,13 @@ expected result:
 3. Restart the application:
 
 `sh run-rails.sh`
+
+There have also be incidents when the web server went down but left a process id file in places, which will prevent a restart.
+
+Look at the rails.log file and you may see the following:
+
+```A server is already running. Check /cul/web/agra-kms.agra.org/rails-app/agra-kms/tmp/pids/server.pid.```
+
+Remove that file with the following command:
+
+```sudo rm /cul/web/agra-kms.agra.org/rails-app/agra-kms/tmp/pids/server.pid```
