@@ -140,7 +140,7 @@ expected result:
 
 `sh run-rails.sh`
 
-There have also be incidents when the web server went down but left a process id file in places, which will prevent a restart.
+There have also be incidents when the web server went down but left a process id file in place, which will prevent a restart.
 
 Look at the rails.log file and you may see the following:
 
@@ -149,3 +149,5 @@ Look at the rails.log file and you may see the following:
 Remove that file with the following command:
 
 ```sudo rm /cul/web/agra-kms.agra.org/rails-app/agra-kms/tmp/pids/server.pid```
+
+After the file has been removed, restart the application as shown above.
