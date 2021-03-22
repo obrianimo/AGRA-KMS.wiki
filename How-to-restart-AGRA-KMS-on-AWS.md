@@ -132,6 +132,10 @@ expected result:
 
 `jaf30    12848     1  0 May19 ?        00:09:53 puma 3.11.4 (tcp://0.0.0.0:3000) [agra-kms]`
 
+_Ben's result:_
+
+`ec2-user 10237  9286  0 21:52 pts/0    00:00:00 grep --color=auto puma`
+
 2. Use the "kill" command to stop that pid:
 
 `kill -9 12848`
