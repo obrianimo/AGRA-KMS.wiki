@@ -34,6 +34,8 @@ Solr process 11450 running on port 8983
 
 Check the status of solr by re-executing the test command above. If it still is not running, examine the `solr.log` file in the application directory for errors.
 
+```tail solr.log```
+
 ***
 
 **Test Fedora**
